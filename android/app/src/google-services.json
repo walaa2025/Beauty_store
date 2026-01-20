@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1030123333803",
+    "project_id": "beautyapp-68093",
+    "storage_bucket": "beautyapp-68093.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1030123333803:android:1535cec767c7ecf0c6afee",
+        "android_client_info": {
+          "package_name": "com.example.beauty_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB2JtvxsbJ300YhJZ9W9ZHEBD9-M9B1OGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
